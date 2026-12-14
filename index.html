@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unicom | Fast BDIX Movie & Live TV Servers</title>
+  <style>
+    :root {
+      --primary: #0ea5e9;
+      --primary-dark: #0284c7;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --success: #22c55e;
+      --radius: 16px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 0 40px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.15rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(14, 165, 233, 0.15);
+      color: var(--primary);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 50px;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 4px;
+      height: 24px;
+      background: var(--primary);
+      border-radius: 4px;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 24px;
+      border: 1px solid rgba(255,255,255,0.06);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(14, 165, 233, 0.1);
+    }
+
+    /* Note */
+    .note {
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-top: 40px;
+      color: #86efac;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 0 30px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .hero {
+        padding: 40px 0 30px;
+      }
+      .card {
+        padding: 20px;
+      }
+    }
+
+    /* Smart TV / large screens */
+    @media (min-width: 1400px) {
+      .container {
+        max-width: 1200px;
+      }
+      .hero h1 {
+        font-size: 3.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">
+        <span>Unicom</span> Network
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">BDIX Powered • Local Speed</div>
+      <h1>Fast Movie & Live TV Servers</h1>
+      <p>Enjoy high-speed streaming and downloads on Unicom network. No buffering, local BDIX speed.</p>
+    </section>
+
+    <!-- Movies -->
+    <section>
+      <h2 class="section-title">Movies Server</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>CTG Fun Movies</h3>
+          <p>Latest Hollywood, Bollywood, Bangla & dual audio movies in HD/4K.</p>
+          <a href="https://ctgfun.com/" target="_blank" rel="noopener" class="btn">
+            Open Movies Server →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live TV -->
+    <section>
+      <h2 class="section-title">Live TV Servers</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Live TV Server 1</h3>
+          <p>Sports, News, Entertainment channels – buffer-free.</p>
+          <a href="http://172.20.6.10:9056/" target="_blank" rel="noopener" class="btn">
+            Open Live TV →
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>Live TV Server 2</h3>
+          <p>Alternative live TV stream for better availability.</p>
+          <a href="http://172.19.17.28/" target="_blank" rel="noopener" class="btn">
+            Open Live TV →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Note -->
+    <div class="note">
+      <strong>Note:</strong> These servers work best on Unicom / BDIX connected network. 
+      Internal IPs (172.x.x.x) may not open from outside Unicom network.
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Unicom Network • All rights reserved</p>
+      <p style="margin-top: 8px; font-size: 0.85rem;">
+        This page only lists available servers. Content is provided by the respective servers.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
