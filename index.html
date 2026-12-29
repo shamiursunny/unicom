@@ -166,7 +166,25 @@
         padding: 35px 0 30px;
       }
     }
-  </style>
+  
+    .app-download-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .app-download-actions .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+</style>
 </head>
 <body>
 
@@ -227,14 +245,12 @@
       <h2 class="section-title">Live TV App Download</h2>
       <div class="grid">
         <div class="card">
-          <h3>Live TV App</h3>
-          <p>Download the Unicom Live TV application.</p>
-          <a href="https://drive.google.com/file/d/1v9YUTx3rvVYQY8BbC5rmwb0E2O0SICRQ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn">Download App ↓</a>
-      <div class="card">
-          <h3>Additional Live TV App</h3>
-          <p>Download the additional Live TV application.</p>
-          <a href="https://drive.google.com/file/d/1CzlFtwO1L428on9fauhRq-ruQ7XE7wWv/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn">Download App ↓</a>
-        </div>
+          <h3>Unicom Live TV Apps</h3>
+          <p>Choose your preferred application to download.</p>
+          <div class="app-download-actions">
+            <a href="https://drive.google.com/file/d/1v9YUTx3rvVYQY8BbC5rmwb0E2O0SICRQ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn">Download App 1 ↓</a>
+            <a href="https://drive.google.com/file/d/1CzlFtwO1L428on9fauhRq-ruQ7XE7wWv/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn">Download App 2 ↓</a>
+          </div>
         </div>
       </div>
     </section>
